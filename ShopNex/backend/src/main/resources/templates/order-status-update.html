@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Your ShopNex Order Status Has Changed</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            background: #fff;
+            max-width: 600px;
+            margin: 40px auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 32px;
+        }
+        .header {
+            background: #2563eb;
+            color: #fff;
+            padding: 15px 0;
+            border-radius: 10px;
+            text-align: center;
+            text-wrap: wrap;
+        }
+        .content {
+            margin: 24px 0;
+            color: #333;
+            font-size: 16px;
+        }
+        .order-status {
+            background: #f1f5f9;
+            padding: 16px;
+            border-radius: 6px;
+            margin: 24px 0;
+            font-size: 18px;
+            text-align: center;
+        }
+        .footer {
+            text-align: center;
+            color: #888;
+            font-size: 13px;
+            margin-top: 32px;
+        }
+        .headerText{
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h2 class="headerText">🎉Your ShopNex Order Status Has Changed🥳</h2>
+    </div>
+    <div class="content">
+        <p>Hi <span th:text="${userName}">Customer</span>,</p>
+        <div class="order-status">
+            Your order <b>#<span th:text="${orderId}">12345</span></b> is now
+            <b th:text="${orderStatus}">Processing</b>.
+        </div>
+        <p>Thank you for shopping with us!</p>
+        <br>
+        <p>Best regards,<br>
+            The ShopNex Team</p>
+    </div>
+    <div class="footer">
+        &copy; 2024 ShopNex. All rights reserved.
+    </div>
+</div>
+</body>
+</html>
